@@ -1,1 +1,1 @@
-Lien wikipédia : 
+[https://fr.wikipedia.org/wiki/Manifeste_des_343](https://fr.wikipedia.org/wiki/Manifeste_des_343) 
