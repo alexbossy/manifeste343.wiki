@@ -7,3 +7,9 @@ Signataires du manifeste
 
 Organisations 
 
+* Tranche d'âge
+* Etudes
+* Activités principales
+* Cercles sociaux 
+
+
