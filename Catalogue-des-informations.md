@@ -9,6 +9,7 @@ Organisations
 
 * Tranche d'âge
 * Etudes
+* Métier
 * Activités principales
 * Cercles sociaux 
 
