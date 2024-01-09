@@ -1,19 +1,61 @@
 
-PROBLEMATIQUE
+Ce catalogue est composé d'une liste d'objets avec leurs propriétés et leurs relations. 
 
-Le manifeste 343 regroupe un ensemble d'individus de sexes féminins ayant pris part au combat de la législation de l'avortement. Celui-ci, signé en 1971, 4 ans avant la loi Veil témoigne d'un courant de pensée se propageant en France à cette époque. Ainsi il est permis de penser que les caractéristiques des agents (les signataires) ont tout avoir avec ce genre de positionnement politique, d'où l'intérêt ici de les extraire dans le but de voir si certaines sont déterminantes dans le façonnement d'idéaux en lien avec le mouvement de libération des femmes. 
+Dans ce fichier:
+
+* chaque feuille (ou table) correspond à une classe (Personne, Organisation, Lieu)
+* les lignes des trois tables correspondent aux individus
+* les colonnes des trois tables correspondent aux propriétés des classes listées ci-dessous
+
+# Objets (avec propriétés) 
+
+Les noms des classes d'objets sont à indiquer au singulier et commencent avec une lettre majuscule.
+
+Le concept, la classe -> classification d'individus partageant les mêmes propriétés
+
+Définitions:
+
+* L'ensemble des individus: extension de la classe
+* Les propriétés qu'ils/elles partagent: intension de la classe
+
+Questions:
+
+* Propriétés stables? Vraiment communes à l'ensemble de la population?
+* Évolution dans le temps et dans l'espace?
+* Éléments structurants dans la population, sous-groupes?
+
+# Personne 
 
 * nom
-* prénom
 * date de naissance
-* lieu d'origine
+* lieu de naissance 
+* origine 
+* occupation 
+* publication
 
-Organisations 
+# Organisation
 
-* Tranche d'âge
-* Etudes
-* Métier
-* Activités principales
+* Nom
+* Type
+* Fondation
 * Cercles sociaux 
 
+# Lieu 
+
+* Nom
+* Type 
+
+# Œuvre 
+
+* Référence bibliographique 
+* Année de publication
+* Lieu de publication 
+
+## Relations entre objets 
+
+* personne est née dans lieu
+* personne est de la famille de personne
+* personne est membre de organisation
+* œuvre a pour auteur personne
+* œuvre a lieu de publication
 
