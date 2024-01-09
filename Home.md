@@ -8,6 +8,6 @@ Ce manifeste et la population qu'il regroupe est pertinent, puisqu'il ne compren
 
 ## Système d'information 
 
-# Phase exploratoire 
-# Création de la base de données 
-# Récupération et analyse de données existantes 
+### Phase exploratoire 
+### Création de la base de données 
+### Récupération et analyse de données existantes 
