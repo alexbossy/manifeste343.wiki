@@ -65,7 +65,9 @@ Cette classe se réfère aux villes dans lesquelles les signataires ont vécu et
 
 * parent (pk_parent, fk_type, notes)
 
-* géographie (pk_géographie, nom, notes)
+* géographie (pk_géographie, fk_type_de_lieu, fk_organisation, nom, notes)
+
+* type de lieu (pk_type_de_lieu, nom, définition, notes) 
 
 * relation_lieu_personne (pk_relation lp, fk_lieu, fk_personne)
 
