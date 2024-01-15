@@ -51,7 +51,7 @@ Cette classe se réfère aux villes dans lesquelles les signataires ont vécu et
 
 ### Conceptualisation des relations selon le modèle conceptuel 
 
-* personne (pk_personne, nom, prenom, fk_date de naissance, notes)
+* personne (pk_personne, nom, prenom, notes)
 
 * appellation (pk_appellation, pk_person, name, sources, notes)
 
@@ -59,11 +59,13 @@ Cette classe se réfère aux villes dans lesquelles les signataires ont vécu et
 
 * métier (pk_metier, nom, définition, notes)
 
-* poursuite (pk_poursuite, fk_personne, fk_metier, fk_organisation,annee_de_debut, annee_de_fin)
+* discipline (pk_discipline, fk_person, fk_nom, fk_définition, sources)
 
-* date de naissance (pk_date de naissance, date, fk_lieu géographique, notes)
+* date de naissance (pk_date de naissance, date, notes)
 
-* géographie (pk_géographie, nom, région, longitude, latitude, notes)
+* parent (pk_parent, fk_type, notes)
+
+* géographie (pk_géographie, nom, notes)
 
 * relation_lieu_personne (pk_relation lp, fk_lieu, fk_personne)
 
