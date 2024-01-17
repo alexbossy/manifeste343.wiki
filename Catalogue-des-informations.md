@@ -1,7 +1,7 @@
 
 Ce catalogue est composé d'une liste d'objets avec leurs propriétés et leurs relations. 
 
-Dans ce fichier:
+
 
 # Objets (avec propriétés) 
 
@@ -13,6 +13,8 @@ Questions:
 * Peut-on observer des propriétés significatives au sein d'une classe témoignant d'un penchant pour le militantisme féministe ? 
 * Quels types de formations ont été suivis par les signataires ? 
 * Est-ce qu'il est possible d'extraire des zones géographiques précises qui seraient des pôles pour un courant de pensée ?
+* Peut-on regrouper les occupations des signataires dans une même catégories ? 
+
 # Personne 
 Cette clase comprend les signataires du manifeste de 1971. 
 
